@@ -1,0 +1,437 @@
+{
+  "models": {
+    "isolation_forest_v20251028_142909": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_142909",
+      "created_at": "2025-10-28T14:29:09.292450",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "one_class_svm_v20251028_142909": {
+      "name": "one_class_svm",
+      "type": "anomaly_detection",
+      "version": "20251028_142909",
+      "created_at": "2025-10-28T14:29:09.292450",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\one_class_svm_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "local_outlier_factor_v20251028_142919": {
+      "name": "local_outlier_factor",
+      "type": "anomaly_detection",
+      "version": "20251028_142919",
+      "created_at": "2025-10-28T14:29:19.819753",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\local_outlier_factor_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_143029": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_143029",
+      "created_at": "2025-10-28T14:30:29.077017",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "one_class_svm_v20251028_143029": {
+      "name": "one_class_svm",
+      "type": "anomaly_detection",
+      "version": "20251028_143029",
+      "created_at": "2025-10-28T14:30:29.077017",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\one_class_svm_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "local_outlier_factor_v20251028_143039": {
+      "name": "local_outlier_factor",
+      "type": "anomaly_detection",
+      "version": "20251028_143039",
+      "created_at": "2025-10-28T14:30:39.728656",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\local_outlier_factor_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_143304": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_143304",
+      "created_at": "2025-10-28T14:33:04.913100",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "one_class_svm_v20251028_143304": {
+      "name": "one_class_svm",
+      "type": "anomaly_detection",
+      "version": "20251028_143304",
+      "created_at": "2025-10-28T14:33:04.917771",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\one_class_svm_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "local_outlier_factor_v20251028_143315": {
+      "name": "local_outlier_factor",
+      "type": "anomaly_detection",
+      "version": "20251028_143315",
+      "created_at": "2025-10-28T14:33:15.638920",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\local_outlier_factor_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_143654": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_143654",
+      "created_at": "2025-10-28T14:36:54.174646",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_145522": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_145522",
+      "created_at": "2025-10-28T14:55:22.763374",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_145955": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_145955",
+      "created_at": "2025-10-28T14:59:55.678048",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_193600": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_193600",
+      "created_at": "2025-10-28T19:36:00.820572",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_193622": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_193622",
+      "created_at": "2025-10-28T19:36:22.912356",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_194415": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_194415",
+      "created_at": "2025-10-28T19:44:15.500537",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_231907": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_231907",
+      "created_at": "2025-10-28T23:19:07.206945",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251028_232029": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251028_232029",
+      "created_at": "2025-10-28T23:20:29.924215",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251029_110545": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251029_110545",
+      "created_at": "2025-10-29T11:05:45.689242",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251029_110605": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251029_110605",
+      "created_at": "2025-10-29T11:06:05.837119",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "isolation_forest_v20251029_121843": {
+      "name": "isolation_forest",
+      "type": "anomaly_detection",
+      "version": "20251029_121843",
+      "created_at": "2025-10-29T12:18:43.100696",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\isolation_forest_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "one_class_svm_v20251029_221218": {
+      "name": "one_class_svm",
+      "type": "anomaly_detection",
+      "version": "20251029_221218",
+      "created_at": "2025-10-29T22:12:18.669762",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\one_class_svm_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "one_class_svm_v20251029_221246": {
+      "name": "one_class_svm",
+      "type": "anomaly_detection",
+      "version": "20251029_221246",
+      "created_at": "2025-10-29T22:12:46.950723",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\one_class_svm_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "local_outlier_factor_v20251029_221252": {
+      "name": "local_outlier_factor",
+      "type": "anomaly_detection",
+      "version": "20251029_221252",
+      "created_at": "2025-10-29T22:12:52.673058",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\local_outlier_factor_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    },
+    "local_outlier_factor_v20251029_221318": {
+      "name": "local_outlier_factor",
+      "type": "anomaly_detection",
+      "version": "20251029_221318",
+      "created_at": "2025-10-29T22:13:18.449722",
+      "metrics": {},
+      "model_path": "d:\\upianalyser\\models\\local_outlier_factor_model.pkl",
+      "feature_names": [
+        "amount",
+        "txn_frequency",
+        "geo_switch_count",
+        "error_code_count",
+        "amount_log",
+        "amount_zscore",
+        "txn_frequency_log"
+      ],
+      "status": "trained"
+    }
+  },
+  "current_production": null
+}

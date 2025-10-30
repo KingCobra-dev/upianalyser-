@@ -1,0 +1,661 @@
+2025-10-28 13:30:22,168 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:30:23,210 - dashboard - INFO - Loading dashboard data...
+2025-10-28 13:30:23,310 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 13:30:23,317 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 13:30:23,335 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 13:30:23,344 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 13:30:23,344 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:30:23,344 - monitoring - INFO - Latest data is 1122.68 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:30:23,417 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:30:23,417 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 13:30:23,826 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:30:45,596 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:30:45,641 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:30:49,235 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:30:49,330 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:30:56,471 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:30:56,536 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:31:07,471 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:31:07,504 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:31:15,861 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:31:15,923 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:31:31,690 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:31:31,759 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:31:39,430 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:31:39,454 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:31:53,924 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:31:53,941 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:32:08,911 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:32:08,944 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:32:23,715 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:32:23,740 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:33:54,797 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:33:55,748 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:34:36,953 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:34:37,014 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:34:43,027 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:35:36,875 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:35:36,889 - dashboard - INFO - Loading dashboard data...
+2025-10-28 13:35:36,917 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 13:35:36,918 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 13:35:36,944 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 13:35:36,952 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 13:35:36,952 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:35:36,960 - monitoring - INFO - Latest data is 1122.77 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:35:37,077 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:35:37,077 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 13:35:37,225 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:35:47,206 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:35:47,364 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:35:59,735 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:35:59,785 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:04,534 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:04,673 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:09,526 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:09,601 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:11,566 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:11,641 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:18,888 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:18,964 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:23,419 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:23,446 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:36:23,457 - monitoring - INFO - Latest data is 1122.78 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:36:23,562 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:36:23,612 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:28,785 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:28,845 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:32,198 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:32,227 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:36:32,239 - monitoring - INFO - Latest data is 1122.78 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:36:32,369 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:36:32,428 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:36:35,980 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:40,206 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:36:40,206 - dashboard - INFO - Loading dashboard data...
+2025-10-28 13:36:40,237 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 13:36:40,244 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 13:36:40,266 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 13:36:40,275 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 13:36:40,275 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:36:40,283 - monitoring - INFO - Latest data is 1122.78 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:36:40,394 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:36:40,400 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 13:36:40,565 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:50:17,747 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:50:21,275 - dashboard - INFO - Loading dashboard data...
+2025-10-28 13:50:21,434 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 13:50:21,440 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 13:50:21,467 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 13:50:21,483 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 13:50:21,487 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:50:21,492 - monitoring - INFO - Latest data is 1123.01 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:50:21,617 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:50:21,617 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 13:50:22,128 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:50:30,315 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:50:30,444 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:50:37,818 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:50:37,880 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:50:43,233 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 13:50:45,254 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 13:55:33,307 - dashboard - INFO - Loading dashboard data...
+2025-10-28 13:55:33,361 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 13:55:33,361 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 13:55:33,379 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 13:55:33,383 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 13:55:33,384 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:55:33,384 - monitoring - INFO - Latest data is 1123.10 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:55:33,425 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:55:33,426 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 13:59:51,351 - dashboard - INFO - Loading dashboard data...
+2025-10-28 13:59:51,415 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 13:59:51,415 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 13:59:51,430 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 13:59:51,434 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 13:59:51,434 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 13:59:51,438 - monitoring - INFO - Latest data is 1123.17 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 13:59:51,482 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 13:59:51,482 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 14:00:15,607 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:00:19,213 - dashboard - INFO - Loading dashboard data...
+2025-10-28 14:00:19,380 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 14:00:19,394 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 14:00:19,422 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 14:00:19,431 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 14:00:19,432 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 14:00:19,441 - monitoring - INFO - Latest data is 1123.18 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 14:00:19,555 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 14:00:19,555 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 14:00:19,993 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:00:29,152 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:00:29,203 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:00:33,467 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:00:33,551 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:01:17,949 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:01:18,013 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:01:21,421 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:01:21,481 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:01:26,560 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:01:28,677 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:10:43,072 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:10:44,937 - dashboard - INFO - Loading dashboard data...
+2025-10-28 14:10:45,057 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 14:10:45,057 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 14:10:45,093 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 14:10:45,098 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 14:10:45,098 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 14:10:45,106 - monitoring - INFO - Latest data is 1123.35 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 14:10:45,234 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 14:10:45,234 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 14:10:45,689 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:10:55,723 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:10:55,773 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:11:00,446 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:11:02,895 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:11:11,537 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:11:14,135 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:11:26,805 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:11:26,880 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:11:32,553 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:11:32,721 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:11:35,288 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:11:35,371 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:11:45,618 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:11:45,683 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:15:32,804 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:15:32,819 - ml_models - WARNING - No production model found
+2025-10-28 14:15:32,819 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:15:32,819 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:15:32,825 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:15:33,036 - ml_models - ERROR - Failed to train isolation_forest: 'dict' object has no attribute 'paths'
+2025-10-28 14:15:33,036 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:15:33,040 - ml_models - ERROR - Failed to train one_class_svm: 'dict' object has no attribute 'paths'
+2025-10-28 14:15:33,040 - ml_models - INFO - Training local_outlier_factor...
+2025-10-28 14:15:44,341 - ml_models - ERROR - Failed to train local_outlier_factor: 'dict' object has no attribute 'paths'
+2025-10-28 14:15:44,348 - fraud_model - ERROR - Enhanced fraud detection failed: 'dict' object has no attribute 'paths'
+2025-10-28 14:19:06,301 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:19:06,307 - ml_models - WARNING - No production model found
+2025-10-28 14:19:06,307 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:19:06,307 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:19:06,315 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:19:06,517 - ml_models - ERROR - Failed to train isolation_forest: 'dict' object has no attribute 'paths'
+2025-10-28 14:19:06,518 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:19:06,522 - ml_models - ERROR - Failed to train one_class_svm: 'dict' object has no attribute 'paths'
+2025-10-28 14:19:06,522 - ml_models - INFO - Training local_outlier_factor...
+2025-10-28 14:19:18,511 - ml_models - ERROR - Failed to train local_outlier_factor: 'dict' object has no attribute 'paths'
+2025-10-28 14:19:18,511 - fraud_model - ERROR - Enhanced fraud detection failed: 'dict' object has no attribute 'paths'
+2025-10-28 14:21:09,930 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:21:09,935 - ml_models - WARNING - No production model found
+2025-10-28 14:21:09,935 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:21:09,935 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:21:09,945 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:21:10,177 - ml_models - ERROR - Failed to train isolation_forest: 'dict' object has no attribute 'paths'
+2025-10-28 14:21:10,177 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:21:10,185 - ml_models - ERROR - Failed to train one_class_svm: 'dict' object has no attribute 'paths'
+2025-10-28 14:21:10,185 - ml_models - INFO - Training local_outlier_factor...
+2025-10-28 14:21:21,268 - ml_models - ERROR - Failed to train local_outlier_factor: 'dict' object has no attribute 'paths'
+2025-10-28 14:21:21,273 - fraud_model - ERROR - Enhanced fraud detection failed: 'dict' object has no attribute 'paths'
+2025-10-28 14:27:35,808 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:27:35,812 - fraud_model - ERROR - Enhanced fraud detection failed: 'EnhancedFraudDetector' object has no attribute 'version_manager'
+2025-10-28 14:29:09,071 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:29:09,075 - ml_models - WARNING - No production model found
+2025-10-28 14:29:09,075 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:29:09,075 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:29:09,083 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:29:09,292 - ml_models - INFO - Registered model: isolation_forest_v20251028_142909
+2025-10-28 14:29:09,292 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 14:29:09,292 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:29:09,292 - ml_models - INFO - Registered model: one_class_svm_v20251028_142909
+2025-10-28 14:29:09,292 - ml_models - INFO - Successfully trained one_class_svm
+2025-10-28 14:29:09,292 - ml_models - INFO - Training local_outlier_factor...
+2025-10-28 14:29:19,819 - ml_models - INFO - Registered model: local_outlier_factor_v20251028_142919
+2025-10-28 14:29:19,821 - ml_models - INFO - Successfully trained local_outlier_factor
+2025-10-28 14:29:19,825 - ml_models - INFO - Training completed. Trained 3 models.
+2025-10-28 14:29:19,861 - fraud_model - INFO - Fraud detection completed. Detected 1 anomalies (33.33%)
+2025-10-28 14:30:28,791 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:30:28,798 - ml_models - WARNING - No production model found
+2025-10-28 14:30:28,798 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:30:28,798 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:30:28,808 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:30:29,077 - ml_models - INFO - Registered model: isolation_forest_v20251028_143029
+2025-10-28 14:30:29,077 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 14:30:29,077 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:30:29,077 - ml_models - INFO - Registered model: one_class_svm_v20251028_143029
+2025-10-28 14:30:29,077 - ml_models - INFO - Successfully trained one_class_svm
+2025-10-28 14:30:29,077 - ml_models - INFO - Training local_outlier_factor...
+2025-10-28 14:30:39,733 - ml_models - INFO - Registered model: local_outlier_factor_v20251028_143039
+2025-10-28 14:30:39,733 - ml_models - INFO - Successfully trained local_outlier_factor
+2025-10-28 14:30:39,733 - ml_models - INFO - Training completed. Trained 3 models.
+2025-10-28 14:30:39,765 - fraud_model - INFO - Fraud detection completed. Detected 2 anomalies (10.00%)
+2025-10-28 14:31:52,505 - dashboard - INFO - Loading dashboard data...
+2025-10-28 14:31:52,573 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 14:31:52,573 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 14:31:52,582 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 14:31:52,588 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 14:31:52,589 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 14:31:52,591 - monitoring - INFO - Latest data is 1123.70 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 14:31:52,640 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 14:31:52,640 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 14:33:04,432 - dashboard - INFO - Loading dashboard data...
+2025-10-28 14:33:04,499 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 14:33:04,499 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 14:33:04,509 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 14:33:04,515 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 14:33:04,515 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 14:33:04,518 - monitoring - INFO - Latest data is 1123.72 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 14:33:04,563 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 14:33:04,563 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 14:33:04,574 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:33:04,582 - ml_models - WARNING - No production model found
+2025-10-28 14:33:04,582 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:33:04,582 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:33:04,611 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:33:04,913 - ml_models - INFO - Registered model: isolation_forest_v20251028_143304
+2025-10-28 14:33:04,913 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 14:33:04,913 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:33:04,917 - ml_models - INFO - Registered model: one_class_svm_v20251028_143304
+2025-10-28 14:33:04,917 - ml_models - INFO - Successfully trained one_class_svm
+2025-10-28 14:33:04,917 - ml_models - INFO - Training local_outlier_factor...
+2025-10-28 14:33:15,638 - ml_models - INFO - Registered model: local_outlier_factor_v20251028_143315
+2025-10-28 14:33:15,638 - ml_models - INFO - Successfully trained local_outlier_factor
+2025-10-28 14:33:15,643 - ml_models - INFO - Training completed. Trained 3 models.
+2025-10-28 14:33:15,673 - fraud_model - INFO - Fraud detection completed. Detected 0 anomalies (0.00%)
+2025-10-28 14:35:20,775 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:35:22,708 - dashboard - INFO - Loading dashboard data...
+2025-10-28 14:35:22,864 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 14:35:22,864 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 14:35:22,891 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 14:35:22,900 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 14:35:22,902 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 14:35:22,918 - monitoring - INFO - Latest data is 1123.76 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 14:35:23,010 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 14:35:23,010 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 14:35:23,391 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:35:38,660 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:35:38,739 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:35:54,118 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:35:54,182 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:36:14,184 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:36:14,252 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:36:19,253 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:36:19,367 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:36:26,694 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:36:26,747 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:36:31,786 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:36:34,320 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:36:36,832 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:36:39,838 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:36:39,995 - ml_models - WARNING - No production model found
+2025-10-28 14:36:39,995 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:36:40,003 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:36:40,144 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:36:54,174 - ml_models - INFO - Registered model: isolation_forest_v20251028_143654
+2025-10-28 14:36:54,174 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 14:36:54,174 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:54:37,516 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:54:39,302 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:55:06,316 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:55:07,532 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:55:07,607 - ml_models - WARNING - No production model found
+2025-10-28 14:55:07,607 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:55:07,607 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:55:07,682 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:55:22,767 - ml_models - INFO - Registered model: isolation_forest_v20251028_145522
+2025-10-28 14:55:22,767 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 14:55:22,769 - ml_models - INFO - Training one_class_svm...
+2025-10-28 14:55:26,534 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:55:26,573 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:55:31,475 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:55:31,558 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:55:35,081 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:55:35,238 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:55:39,199 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:55:39,286 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:55:42,973 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:55:43,156 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:56:19,391 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:56:19,460 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:56:28,325 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:56:28,427 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:56:35,408 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:56:35,505 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:56:47,843 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:56:47,944 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:59:14,493 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:59:14,553 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:59:20,813 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:59:23,815 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 14:59:34,611 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 14:59:37,742 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 14:59:37,908 - ml_models - WARNING - No production model found
+2025-10-28 14:59:37,908 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 14:59:37,908 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 14:59:38,104 - ml_models - INFO - Training isolation_forest...
+2025-10-28 14:59:55,678 - ml_models - INFO - Registered model: isolation_forest_v20251028_145955
+2025-10-28 14:59:55,678 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 14:59:55,678 - ml_models - INFO - Training one_class_svm...
+2025-10-28 15:08:35,436 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:08:35,637 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:08:41,939 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:08:42,002 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:08:46,664 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:08:46,800 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:08:56,757 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:08:56,846 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:15:54,647 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:15:54,733 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:18:09,134 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:18:09,207 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:18:18,805 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:18:18,893 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:18:23,795 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:18:23,853 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:18:36,725 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:18:36,919 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:27:58,718 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:27:58,828 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:28:02,725 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:28:02,832 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:28:17,451 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:28:17,530 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:41:22,359 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:41:24,227 - dashboard - INFO - Loading dashboard data...
+2025-10-28 15:41:24,597 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 15:41:24,602 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 15:41:24,628 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 15:41:24,635 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 15:41:24,637 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 15:41:24,643 - monitoring - INFO - Latest data is 1124.86 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 15:41:24,747 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 15:41:24,750 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 15:41:25,241 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:41:34,643 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:41:34,695 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:41:41,140 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:41:41,181 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:41:45,015 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:41:45,060 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:41:47,482 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:41:47,525 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:42:12,523 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:42:12,581 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:42:19,564 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:42:19,649 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:42:29,105 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:42:29,136 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:42:33,938 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:42:33,972 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:42:36,310 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:42:36,327 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 15:42:42,117 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 15:42:44,391 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:33:56,798 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:33:59,546 - dashboard - INFO - Loading dashboard data...
+2025-10-28 19:33:59,954 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 19:33:59,970 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 19:33:59,998 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 19:34:00,004 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 19:34:00,009 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 19:34:00,018 - monitoring - INFO - Latest data is 1128.74 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 19:34:00,174 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 19:34:00,174 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 19:34:00,707 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:34:49,000 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:34:49,091 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:34:55,072 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:34:55,141 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:35:00,345 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:35:00,488 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:35:23,982 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:35:24,039 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:35:31,360 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:35:33,827 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:35:42,274 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:35:45,243 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 19:35:45,432 - ml_models - WARNING - No production model found
+2025-10-28 19:35:45,432 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 19:35:45,437 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 19:35:45,583 - ml_models - INFO - Training isolation_forest...
+2025-10-28 19:36:00,827 - ml_models - INFO - Registered model: isolation_forest_v20251028_193600
+2025-10-28 19:36:00,830 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 19:36:00,830 - ml_models - INFO - Training one_class_svm...
+2025-10-28 19:36:02,630 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:36:05,586 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 19:36:05,744 - ml_models - WARNING - No production model found
+2025-10-28 19:36:05,752 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 19:36:05,752 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 19:36:05,902 - ml_models - INFO - Training isolation_forest...
+2025-10-28 19:36:06,852 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:36:07,556 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:36:16,737 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:36:16,922 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:36:22,912 - ml_models - INFO - Registered model: isolation_forest_v20251028_193622
+2025-10-28 19:36:22,912 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 19:36:22,927 - ml_models - INFO - Training one_class_svm...
+2025-10-28 19:39:43,934 - dashboard - INFO - Loading dashboard data...
+2025-10-28 19:39:44,132 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 19:39:44,144 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 19:39:44,163 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 19:39:44,176 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 19:39:44,187 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 19:39:44,188 - monitoring - INFO - Latest data is 1128.83 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 19:39:44,324 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 19:39:44,324 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 19:40:35,575 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:40:37,229 - dashboard - INFO - Loading dashboard data...
+2025-10-28 19:40:37,329 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 19:40:37,329 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 19:40:37,345 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 19:40:37,345 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 19:40:37,345 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 19:40:37,361 - monitoring - INFO - Latest data is 1128.85 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 19:40:37,425 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 19:40:37,425 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 19:40:37,762 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:42:49,466 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:42:49,551 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:43:04,409 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:43:04,493 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:43:10,995 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:43:11,061 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:43:15,600 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:43:15,815 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:43:31,350 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:43:31,390 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:43:40,522 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:43:43,263 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 19:43:48,322 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 19:43:53,019 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 19:43:53,263 - ml_models - WARNING - No production model found
+2025-10-28 19:43:53,274 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 19:43:53,278 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 19:43:53,488 - ml_models - INFO - Training isolation_forest...
+2025-10-28 19:44:15,506 - ml_models - INFO - Registered model: isolation_forest_v20251028_194415
+2025-10-28 19:44:15,508 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 19:44:15,508 - ml_models - INFO - Training one_class_svm...
+2025-10-28 23:17:09,002 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:17:11,912 - dashboard - INFO - Loading dashboard data...
+2025-10-28 23:17:12,348 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 23:17:12,348 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 23:17:12,391 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 23:17:12,391 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 23:17:12,399 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 23:17:12,402 - monitoring - INFO - Latest data is 1132.46 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 23:17:12,524 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 23:17:12,532 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 23:17:13,007 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:17:41,816 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:17:41,832 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:17:46,580 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:17:46,648 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:18:02,467 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:18:02,495 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:18:07,042 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:18:08,109 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:18:58,917 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:19:00,034 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 23:19:00,101 - ml_models - WARNING - No production model found
+2025-10-28 23:19:00,101 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 23:19:00,101 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 23:19:00,152 - ml_models - INFO - Training isolation_forest...
+2025-10-28 23:19:07,206 - ml_models - INFO - Registered model: isolation_forest_v20251028_231907
+2025-10-28 23:19:07,206 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 23:19:07,206 - ml_models - INFO - Training one_class_svm...
+2025-10-28 23:19:10,398 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:19:10,427 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:19:48,588 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:19:48,609 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:19:50,969 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:19:50,994 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:19:54,510 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:19:54,526 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:20:00,335 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:20:02,291 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:20:17,503 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:20:19,184 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-28 23:20:19,269 - ml_models - WARNING - No production model found
+2025-10-28 23:20:19,285 - fraud_model - INFO - No production model found, training new models...
+2025-10-28 23:20:19,287 - ml_models - INFO - Training anomaly detection models...
+2025-10-28 23:20:19,372 - ml_models - INFO - Training isolation_forest...
+2025-10-28 23:20:29,928 - ml_models - INFO - Registered model: isolation_forest_v20251028_232029
+2025-10-28 23:20:29,928 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-28 23:20:29,928 - ml_models - INFO - Training one_class_svm...
+2025-10-28 23:20:33,667 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:20:33,725 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:20:37,724 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:20:37,817 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:20:43,421 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:20:55,841 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:20:55,850 - dashboard - INFO - Loading dashboard data...
+2025-10-28 23:20:55,866 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-28 23:20:55,875 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-28 23:20:55,883 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-28 23:20:55,896 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-28 23:20:55,896 - monitoring - INFO - Collecting system health metrics...
+2025-10-28 23:20:55,903 - monitoring - INFO - Latest data is 1132.52 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-28 23:20:55,967 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-28 23:20:55,969 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-28 23:20:56,064 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:22:20,708 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:22:20,800 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:22:21,545 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:22:21,642 - dashboard - INFO - Dashboard rendering completed
+2025-10-28 23:22:23,126 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-28 23:22:23,208 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 00:05:20,462 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 00:05:20,545 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 00:05:24,239 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 00:05:24,377 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 00:05:44,633 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 00:05:44,721 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 00:06:56,963 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 00:06:57,014 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 00:07:04,499 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 00:07:06,816 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:01:33,041 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:01:34,198 - dashboard - INFO - Loading dashboard data...
+2025-10-29 11:01:34,508 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-29 11:01:34,512 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-29 11:01:34,523 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-29 11:01:34,532 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-29 11:01:34,534 - monitoring - INFO - Collecting system health metrics...
+2025-10-29 11:01:34,540 - monitoring - INFO - Latest data is 1144.20 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-29 11:01:34,625 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-29 11:01:34,626 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-29 11:01:35,130 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:02:44,186 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:02:44,228 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:03:11,137 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:03:11,177 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:03:23,178 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:03:23,280 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:05:04,292 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:05:04,319 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:05:10,336 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:05:10,900 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:05:40,905 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:05:41,558 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-29 11:05:41,590 - ml_models - WARNING - No production model found
+2025-10-29 11:05:41,591 - fraud_model - INFO - No production model found, training new models...
+2025-10-29 11:05:41,592 - ml_models - INFO - Training anomaly detection models...
+2025-10-29 11:05:41,625 - ml_models - INFO - Training isolation_forest...
+2025-10-29 11:05:45,690 - ml_models - INFO - Registered model: isolation_forest_v20251029_110545
+2025-10-29 11:05:45,691 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-29 11:05:45,691 - ml_models - INFO - Training one_class_svm...
+2025-10-29 11:05:49,285 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:05:51,976 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-29 11:05:52,159 - ml_models - WARNING - No production model found
+2025-10-29 11:05:52,161 - fraud_model - INFO - No production model found, training new models...
+2025-10-29 11:05:52,164 - ml_models - INFO - Training anomaly detection models...
+2025-10-29 11:05:52,335 - ml_models - INFO - Training isolation_forest...
+2025-10-29 11:06:05,839 - ml_models - INFO - Registered model: isolation_forest_v20251029_110605
+2025-10-29 11:06:05,840 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-29 11:06:05,842 - ml_models - INFO - Training one_class_svm...
+2025-10-29 11:21:12,619 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:21:12,766 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:21:17,798 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:21:17,858 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:21:59,276 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:21:59,353 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:22:04,759 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:22:04,866 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 11:22:13,636 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 11:22:13,709 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:15:04,079 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:15:04,079 - dashboard - INFO - Loading dashboard data...
+2025-10-29 12:15:04,104 - dashboard - INFO - Loaded 1000 gold transactions
+2025-10-29 12:15:04,106 - dashboard - INFO - Loaded 100 ml_alerts
+2025-10-29 12:15:04,122 - dashboard - INFO - Loaded 1000 bronze_transactions
+2025-10-29 12:15:04,128 - dashboard - INFO - Loaded 126 bronze_bugs
+2025-10-29 12:15:04,131 - monitoring - INFO - Collecting system health metrics...
+2025-10-29 12:15:04,136 - monitoring - INFO - Latest data is 1145.42 hours old: d:\upianalyser\data\gold\gold_transactions.parquet
+2025-10-29 12:15:04,208 - monitoring - INFO - System health check completed. Status: healthy
+2025-10-29 12:15:04,208 - dashboard - INFO - Dashboard data loaded successfully
+2025-10-29 12:15:04,301 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:15:40,154 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:15:40,204 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:15:47,660 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:15:47,695 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:15:51,151 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:15:51,235 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:16:54,091 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:16:54,133 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:17:35,973 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:17:36,013 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:17:39,553 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:17:39,635 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:18:03,092 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:18:03,123 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:18:10,803 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:18:13,161 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:18:28,408 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:18:30,555 - fraud_model - INFO - Applying enhanced fraud detection...
+2025-10-29 12:18:30,646 - ml_models - WARNING - No production model found
+2025-10-29 12:18:30,646 - fraud_model - INFO - No production model found, training new models...
+2025-10-29 12:18:30,646 - ml_models - INFO - Training anomaly detection models...
+2025-10-29 12:18:30,755 - ml_models - INFO - Training isolation_forest...
+2025-10-29 12:18:43,100 - ml_models - INFO - Registered model: isolation_forest_v20251029_121843
+2025-10-29 12:18:43,100 - ml_models - INFO - Successfully trained isolation_forest
+2025-10-29 12:18:43,100 - ml_models - INFO - Training one_class_svm...
+2025-10-29 12:18:48,492 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:18:48,561 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:18:59,612 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:18:59,745 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:53:25,858 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:53:25,908 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 12:53:34,931 - dashboard - INFO - Starting BigUPI AuditLens Dashboard
+2025-10-29 12:53:35,042 - dashboard - INFO - Dashboard rendering completed
+2025-10-29 22:12:18,677 - ml_models - INFO - Registered model: one_class_svm_v20251029_221218
+2025-10-29 22:12:18,680 - ml_models - INFO - Successfully trained one_class_svm
+2025-10-29 22:12:18,680 - ml_models - INFO - Training local_outlier_factor...
+2025-10-29 22:12:46,969 - ml_models - INFO - Registered model: one_class_svm_v20251029_221246
+2025-10-29 22:12:46,969 - ml_models - INFO - Successfully trained one_class_svm
+2025-10-29 22:12:46,974 - ml_models - INFO - Training local_outlier_factor...
+2025-10-29 22:12:52,701 - ml_models - INFO - Registered model: local_outlier_factor_v20251029_221252
+2025-10-29 22:12:52,719 - ml_models - INFO - Successfully trained local_outlier_factor
+2025-10-29 22:12:52,949 - ml_models - INFO - Training completed. Trained 3 models.
+2025-10-29 22:13:18,460 - ml_models - INFO - Registered model: local_outlier_factor_v20251029_221318
+2025-10-29 22:13:18,460 - ml_models - INFO - Successfully trained local_outlier_factor
+2025-10-29 22:13:18,468 - ml_models - INFO - Training completed. Trained 3 models.
+2025-10-29 22:13:21,116 - fraud_model - INFO - Fraud detection completed. Detected 24997 anomalies (10.00%)
+2025-10-29 22:13:31,788 - fraud_model - INFO - Fraud detection completed. Detected 24997 anomalies (10.00%)

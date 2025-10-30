@@ -1,0 +1,71 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
+faker
+pyarrow
+plotly
+
+# Configuration and Environment
+python-dotenv
+pydantic>=2.0.0
+
+# Enhanced ML and Data Processing
+xgboost
+lightgbm
+imbalanced-learn
+category-encoders
+
+# API and Web Framework
+fastapi
+uvicorn[standard]
+httpx
+slowapi
+python-multipart
+
+# Authentication and Security
+PyJWT
+python-jose[cryptography]
+passlib[bcrypt]
+cryptography
+
+# Data Validation and Quality
+great-expectations
+pandera
+
+# Testing
+pytest
+pytest-cov
+pytest-mock
+pytest-asyncio
+
+# Code Quality
+black
+flake8
+mypy
+isort
+
+# Monitoring and Logging
+prometheus-client
+structlog
+
+# Development Tools
+jupyter
+notebook
+pre-commit
+
+# Database (for future use)
+sqlalchemy
+alembic
+
+# Security
+python-jose[cryptography]
+PyJWT
+
+# Utilities
+click
+tqdm
+colorama
+pyspark

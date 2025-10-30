@@ -1,0 +1,21 @@
+transaction_id,timestamp,amount,from_user,to_user,status
+TX00001,2023-06-01 08:15:30,1250.75,user123,merchant456,completed
+TX00002,2023-06-01 09:22:45,89.50,user123,shop789,completed
+TX00003,2023-06-01 10:05:12,5000.00,user123,vendor321,completed
+TX00004,2023-06-01 11:30:22,125.25,user456,shop789,completed
+TX00005,2023-06-01 12:45:18,75.80,user456,merchant456,completed
+TX00006,2023-06-01 13:10:05,3500.00,user456,vendor321,failed
+TX00007,2023-06-01 14:25:40,220.15,user789,merchant456,completed
+TX00008,2023-06-01 15:40:33,95.60,user789,shop789,completed
+TX00009,2023-06-01 16:55:27,8500.00,user789,vendor321,completed
+TX00010,2023-06-01 17:30:15,45.25,user123,shop789,completed
+TX00011,2023-06-01 18:20:10,125.75,user123,merchant456,completed
+TX00012,2023-06-01 19:05:55,2500.00,user123,vendor321,failed
+TX00013,2023-06-01 20:15:42,78.30,user456,shop789,completed
+TX00014,2023-06-01 21:30:18,150.25,user456,merchant456,completed
+TX00015,2023-06-01 22:45:05,12000.00,user456,vendor321,completed
+TX00016,2023-06-01 23:10:33,65.90,user789,merchant456,completed
+TX00017,2023-06-02 08:25:27,110.45,user789,shop789,completed
+TX00018,2023-06-02 09:40:15,4500.00,user789,vendor321,failed
+TX00019,2023-06-02 10:55:10,35.25,user123,shop789,completed
+TX00020,2023-06-02 11:20:55,95.80,user123,merchant456,completed
